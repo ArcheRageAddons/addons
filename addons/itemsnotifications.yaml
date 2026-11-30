@@ -1,0 +1,17 @@
+name: Items notifications
+folder_name: itemsnotifications
+author: PanSeek
+version: 1.0.0
+category: Other
+keywords:
+  - notifications
+  - items
+github:
+  repo: PanSeek/archerage-addons
+  branch: main
+  commit: 396c5af4b2f8a8c1edf2a5c28e4c82a55db8d53b
+  path: items-notifications
+has_dangerous_files: false
+submitter_discord: PanSeek
+submitter_github: PanSeek
+submitted_at: '2026-11-30T21:10:42.530Z'
