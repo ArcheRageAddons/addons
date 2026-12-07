@@ -1,0 +1,24 @@
+name: Treasure Map Hunter
+folder_name: GranolasTreasureHunter
+author: Granolah
+version: 1.0.0
+description: >-
+  Automatically detects maps in your inventory, sorts them back proximity to your current location. Click on the Closest
+  Teleport and it will automatically select the closest teleport.
+
+  NOTE: I had to manually get the coordinates for every teleport my Nuian-exiled-to-east character had. If you have a
+  teleport that is not listed, DM me on discord with a screenshot of you pressing the location button on the map fully
+  zoomed out with your mouse hovering over the location
+category: Other
+keywords:
+  - map
+  - ui
+  - qol
+github:
+  repo: GranolahAA/GranolahsTreasureHunter
+  branch: main
+  commit: c74d5008c7be19121fa2960a8f27839d9b63c616
+has_dangerous_files: false
+submitter_discord: Granolah
+submitter_github: GranolahAA
+submitted_at: '2026-12-07T04:51:51.954Z'
