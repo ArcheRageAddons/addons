@@ -1,0 +1,22 @@
+name: Granolah's Inventory Helper
+folder_name: wealthtracker
+author: Granolah
+version: 1.0.0
+description: >-
+  Track all chest and pocket inventories, search through them and automatically locate duplicate items for more
+  efficient storing
+category: Quality of Life
+keywords:
+  - inventory
+  - management
+  - QoL
+dependencies:
+  - globals
+github:
+  repo: GranolahAA/Inventory-Helper
+  branch: main
+  commit: ad96dfde27323b22a3f0ae9c388dfa7fdbdd4d4f
+has_dangerous_files: false
+submitter_discord: Granolah
+submitter_github: GranolahAA
+submitted_at: '2026-12-07T04:48:33.710Z'
