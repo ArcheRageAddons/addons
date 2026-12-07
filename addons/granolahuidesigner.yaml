@@ -1,0 +1,19 @@
+name: Granolah's UI Designer
+folder_name: GranolahUIDesigner
+author: Granolah
+version: 1.0.0
+description: Change UI element colors. Color blind friendly preset available
+category: Other
+keywords:
+  - ui
+  - qol
+dependencies:
+  - globals
+github:
+  repo: GranolahAA/UI-Designer-Color-Blind-Mode
+  branch: main
+  commit: 675ed36ad60d78e4bd2d4f6430832181f447169a
+has_dangerous_files: false
+submitter_discord: Granolah
+submitter_github: GranolahAA
+submitted_at: '2026-12-07T04:49:55.956Z'
