@@ -1,0 +1,18 @@
+name: Granolahs Treasure Hunter
+folder_name: GranolahsTreasureHunter
+author: Granolah
+version: 1.0.0
+description: >-
+  Scans your inventory for treasure maps, provides a highly detailed compass and provides an optional "Open Closest"
+  button that will automatically pick the closest portal for you.
+
+  Portals are based off my character, an exiled-to-east Nuian
+category: Other
+github:
+  repo: GranolahAA/GranolahsTreasureHunter
+  branch: main
+  commit: 04c1d99daa8c515b4506cbdb0555abf3c5d1f616
+has_dangerous_files: false
+submitter_discord: Granolah
+submitter_github: GranolahAA
+submitted_at: '2026-12-10T22:53:51.941Z'
