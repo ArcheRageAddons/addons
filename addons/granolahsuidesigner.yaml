@@ -1,0 +1,16 @@
+name: UI Designer
+folder_name: GranolahsUIDesigner
+author: Granolah
+version: 1.0.0
+description: Change the color of any static UI element. Colorblind preset mode included
+category: Other
+dependencies:
+  - globals
+github:
+  repo: GranolahAA/UI-Designer-Color-Blind-Mode
+  branch: main
+  commit: dcbc79b4dd6960bc00bca86194d15dd7fac0f8d1
+has_dangerous_files: false
+submitter_discord: Granolah
+submitter_github: GranolahAA
+submitted_at: '2026-12-10T22:52:07.436Z'
