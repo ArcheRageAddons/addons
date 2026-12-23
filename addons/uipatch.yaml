@@ -1,7 +1,7 @@
 name: DarkMode Patcher
 folder_name: uipatch
 author: Koala
-version: 1.0.12
+version: 1.0.13
 category: Other
 icon: https://raw.githubusercontent.com/Koalazau/ArcheRageAddonsIcons/main/darkmode.png
 dependencies:
@@ -10,9 +10,9 @@ overlay_of: darkmodecore
 github:
   repo: Koalazau/ArcheRageAddons
   branch: main
-  commit: 01ded72a1947aadcbf6d1076c76adca32d72db96
+  commit: 0a08bf7efbd89d6482f9b9105c9a7b4c750bdd96
   path: darkmodeupdate
 has_dangerous_files: false
 submitter_discord: Koala
 submitter_github: Koalazau
-submitted_at: '2026-11-04T10:22:22.912Z'
+submitted_at: '2026-12-23T08:29:44.222Z'
